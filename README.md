@@ -8,9 +8,9 @@
 
 ## 주요 기능
 
-- 호텔 서비스 프론트엔드
-- 인증과 데이터 처리를 위한 백엔드
-- 초기 데이터와 테스트 코드
+- 회원가입·로그인
+- 호텔·객실 조회와 예약
+- 예약 관리와 이용 후기
 
 ## 기술 스택
 
@@ -30,6 +30,7 @@
 ```bash
 cd stayhub-backend
 npm ci
+# .env.example을 .env로 복사하고 설정값을 채운 뒤
 npm run dev
 ```
 
@@ -38,6 +39,7 @@ npm run dev
 ```bash
 cd stayhub-frontend
 npm ci
+# .env.example을 .env로 복사하고 설정값을 채운 뒤
 npm run dev
 ```
 
